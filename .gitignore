@@ -31,3 +31,7 @@ __pycache__/
 
 # Anotacoes locais de trabalho, fora do pacote de entrega
 CONTINUIDADE.md
+
+# Video original da demonstracao: 231 MB, acima do limite do GitHub.
+# O repositorio versiona a versao comprimida em .mp4.
+*.mov
